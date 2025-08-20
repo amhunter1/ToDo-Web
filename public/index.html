@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Görevlerim & Notlarım - Melüt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="user-info">
+                <h1>Melüt</h1>
+                <a href="https://github.com/amhunter1" target="_blank" class="github-link">
+                    <span>GitHub: amhunter1</span>
+                </a>
+            </div>
+        </header>
+
+        <div class="content">
+            <div class="card">
+                <div class="card-header">
+                    <h2>⏰ Görevlerim</h2>
+                    <div class="counter">
+                        <span id="completedCount">0</span>/<span id="totalCount">0</span> tamamlandı
+                    </div>
+                </div>
+                
+                <div class="add-todo">
+                    <input type="text" id="todoInput" placeholder="Yeni görev ekle..." />
+                    <button id="addTodoBtn">➕</button>
+                </div>
+                
+                <div id="todoList" class="todo-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">⏰</div>
+                        <p>Henüz görev eklenmemiş.</p>
+                        <p class="empty-subtitle">Yukarıdan yeni bir görev ekleyebilirsin!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>📝 Notlarım</h2>
+                    <button id="addNoteBtn" class="add-note-btn">➕ Yeni Not</button>
+                </div>
+
+                <div id="noteForm" class="note-form hidden">
+                    <input type="text" id="noteTitle" placeholder="Not başlığı..." />
+                    <textarea id="noteContent" placeholder="Not içeriği..." rows="4"></textarea>
+                    <div class="note-actions">
+                        <button id="saveNoteBtn">💾 Kaydet</button>
+                        <button id="cancelNoteBtn">❌ İptal</button>
+                    </div>
+                </div>
+
+                <div id="notesList" class="notes-list">
+                    <div class="empty-state">
+                        <div class="empty-icon">📝</div>
+                        <p>Henüz not eklenmemiş.</p>
+                        <p class="empty-subtitle">Yukarıdan yeni bir not ekleyebilirsin!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
