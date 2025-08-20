@@ -1,4 +1,4 @@
-# 📝 Melüt'ün To-Do List ve Not Alma Uygulaması
+# 📝 To-Do List WebSite
 
 Bu proje, **Melüt** için özel olarak tasarlanmış basit ve modern bir to-do list ve not alma uygulamasıdır. Tamamen **Node.js** ve **Express** ile yapılmıştır.
 
