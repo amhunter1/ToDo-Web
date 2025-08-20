@@ -1,6 +1,6 @@
 # 📝 To-Do List WebSite
 
-Bu proje, **Melüt** için özel olarak tasarlanmış basit ve modern bir to-do list ve not alma uygulamasıdır. Tamamen **Node.js** ve **Express** ile yapılmıştır.
+Bu proje, not alma ve görev listesi websitesi için **Node.js** ve **Express** ile yapılmıştır.
 
 ## ✨ Özellikler
 
@@ -10,7 +10,6 @@ Bu proje, **Melüt** için özel olarak tasarlanmış basit ve modern bir to-do 
 - 🎨 **Modern Tasarım**: Glassmorphism efektleri ve gradient arka plan
 - 📱 **Responsive**: Mobil ve masaüstü uyumlu
 - 🇹🇷 **Türkçe**: Tamamen Türkçe arayüz
-- 👤 **Kişisel**: Melüt adı ve GitHub profili (amhunter1) öne çıkarılmış
 
 ## 🚀 Kurulum ve Çalıştırma
 
